@@ -7,7 +7,7 @@ Remember: A server can support many different KX methods at different key streng
 
 **Example curl request**  
 ```sh
-$ curl 'http://tls.thejetlag.de:1337/api/v0/pfs/distribution
+$ curl 'http://tls.thejetlag.de:1337/api/v0/pfs/distribution'
 ```
 
 **Example Response**
