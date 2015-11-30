@@ -6,14 +6,19 @@ Displays how many servers have perfect forward secrecy enabled and how many does
 
 **Example curl request**  
 ```sh
-$ curl 'http://tls.thejetlag.de:1337/api/v0/pfs/overview
+$ curl 'http://tls.thejetlag.de:1337/api/v0/pfs/overview'
 ```
 
 **Example Response**
 ```json
-{
-    "pfsEnabled": 36540,
-    "pfsDisabled": 32290,
-    "total": 68830
-}
+[
+    {
+        "_id": "565b876db24c080b4e10f5f8",
+        "month": "2015_11",
+        "pfsEnabled": 217092,
+        "pfsDisabled": 141164,
+        "total": 358256,
+        "__v": 0,
+    }
+]
 ```
