@@ -9,6 +9,16 @@ Reminder: Of course one single server can support many many different cipher sui
 $ curl 'http://tls.thejetlag.de:1337/api/v0/ciphers/summary'
 ```
 
+It is also possible to request the summarized results of a specific top level domain by simply extending the URL to call. For example, let us assume we only wanted to view the results for top level domain 'ru'. Instead of
+> ``/ciphers/summary``
+we would then write
+> ``/ciphers/summary?tld=ru``
+
+**Example curl request for top level domain 'ru'**
+```sh
+$ curl 'http://tls.thejetlag.de:1337/api/v0/ciphers/summary?tld=ru'
+```
+
 **Example Response**
 ```json
 [
@@ -51,3 +61,4 @@ $ curl 'http://tls.thejetlag.de:1337/api/v0/ciphers/summary'
 ]
 ```
 For example, AES128-SHA in TLSv1.0 is accepted (not preferred) by 35617 servers. Reminder: Of course a server can support many many different cipher suites.
+
