@@ -9,9 +9,7 @@ Reminder: Of course one single server can support many many different cipher sui
 $ curl 'http://tls.thejetlag.de:1337/api/v0/ciphers/summary'
 ```
 
-It is also possible to request the summarized results of a specific top level domain by simply extending the URL to call. For example, let us assume we only wanted to view the results for top level domain 'ru'. Instead of
-> ``/ciphers/summary``
-we would then write
+It is also possible to request the summarized results of a specific top level domain by simply extending the URL to call. For example, let us assume we only wanted to view the results for top level domain 'ru':
 > ``/ciphers/summary?tld=ru``
 
 **Example curl request for top level domain 'ru'**
