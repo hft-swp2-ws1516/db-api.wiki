@@ -58,5 +58,5 @@ $ curl 'http://h2511680.stratoserver.net:1337/api/v0/ciphers/summary?tld=ru'
     }
 ]
 ```
-For example, AES128-SHA in TLSv1.0 is accepted (not preferred) by 35617 servers. Reminder: Of course a server can support many many different cipher suites.
+For example, AES128-SHA in TLSv1.0 is accepted (not preferred) by 203639 servers. Reminder: Of course a server can support many many different cipher suites.
 
