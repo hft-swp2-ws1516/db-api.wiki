@@ -7,7 +7,7 @@ Remember: A server can support many different KX methods at different key streng
 
 **Example curl request**  
 ```sh
-$ curl 'http://tls.thejetlag.de:1337/api/v0/pfs/distribution'
+$ curl 'http://h2511680.stratoserver.net:1337/api/v0/pfs/distribution'
 ```
 
 **Example Response**
@@ -112,4 +112,4 @@ $ curl 'http://tls.thejetlag.de:1337/api/v0/pfs/distribution'
     }
 ]
 ```
-Explanation: For example, DH as key exchange method with 4096 Bits is supported by 667 servers.
+Explanation: For example, DH as key exchange method with 4096 Bits is supported by 3666 servers.
