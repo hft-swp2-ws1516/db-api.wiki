@@ -7,7 +7,7 @@ Remember: A server can support many different MACs.
 
 **Example curl request**  
 ```sh
-$ curl 'http://tls.thejetlag.de:1337/api/v0/mac/distribution'
+$ curl 'http://h2511680.stratoserver.net:1337/api/v0/mac/distribution'
 ```
 
 **Example Response**
