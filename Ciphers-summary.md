@@ -6,7 +6,7 @@ Reminder: Of course one single server can support many many different cipher sui
 
 **Example curl request**  
 ```sh
-$ curl 'http://tls.thejetlag.de:1337/api/v0/ciphers/summary'
+$ curl 'http://h2511680.stratoserver.net:1337/api/v0/ciphers/summary'
 ```
 
 It is also possible to request the summarized results of a specific top level domain by simply extending the URL to call. For example, let us assume we only wanted to view the results for top level domain 'ru':
@@ -14,7 +14,7 @@ It is also possible to request the summarized results of a specific top level do
 
 **Example curl request for top level domain 'ru'**
 ```sh
-$ curl 'http://tls.thejetlag.de:1337/api/v0/ciphers/summary?tld=ru'
+$ curl 'http://h2511680.stratoserver.net:1337/api/v0/ciphers/summary?tld=ru'
 ```
 
 **Example Response**
