@@ -3,11 +3,12 @@ Remember: A server can support many different KX methods at different key streng
 > ``/pfs/distribution``
 
 **Parameters**
-- This endpoint doesn't need any parameters.
+- tld: via tld parameter you can receive specific information for top level domain
 
 **Example curl request**  
 ```sh
 $ curl 'http://h2511680.stratoserver.net:1337/api/v0/pfs/distribution'
+$ curl 'http://h2511680.stratoserver.net:1337/api/v0/pfs/distribution?tld=com'
 ```
 
 **Example Response**
