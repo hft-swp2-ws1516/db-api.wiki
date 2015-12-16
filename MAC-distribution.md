@@ -3,11 +3,12 @@ Remember: A server can support many different MACs.
 > ``/mac/distribution``
 
 **Parameters**
-- This endpoint doesn't need any parameters.
+- tld: get result specific for top level domain
 
 **Example curl request**  
 ```sh
 $ curl 'http://h2511680.stratoserver.net:1337/api/v0/mac/distribution'
+$ curl 'http://h2511680.stratoserver.net:1337/api/v0/mac/distribution?tld=de'
 ```
 
 **Example Response**
