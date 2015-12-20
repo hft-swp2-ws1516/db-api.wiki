@@ -1,5 +1,5 @@
 Displays how many servers have exp-enabled cipher suites.
-> ``/exp/enabled``
+> ``/exp/overview``
 
 **Parameters**
 - tld: get result specific for top level domain
