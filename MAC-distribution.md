@@ -7,8 +7,8 @@ Remember: A server can support many different MACs.
 
 **Example curl request**  
 ```sh
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/mac/distribution'
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/mac/distribution?tld=de'
+$ curl 'https://hotcat.de:1337/api/v0/mac/distribution'
+$ curl 'https://hotcat.de:1337/api/v0/mac/distribution?tld=de'
 ```
 
 **Example Response**
