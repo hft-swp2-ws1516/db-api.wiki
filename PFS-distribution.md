@@ -7,8 +7,8 @@ Remember: A server can support many different KX methods at different key streng
 
 **Example curl request**  
 ```sh
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/pfs/distribution'
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/pfs/distribution?tld=com'
+$ curl 'https://hotcat.de:1337/api/v0/pfs/distribution'
+$ curl 'https://hotcat.de:1337/api/v0/pfs/distribution?tld=com'
 ```
 
 **Example Response**
