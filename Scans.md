@@ -13,7 +13,7 @@ Returns a list of scans.
 
 **Example curl request**  
 ```sh
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/scans?page=3'
+$ curl 'https://hotcat.de:1337/api/v0/scans?page=3'
 ```
 
 **Example Response**
@@ -115,7 +115,7 @@ Returns a list of scans.
 
 **Example curl request**  
 ```sh
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/scans/5657190906be87ad37402dcc'
+$ curl 'https://hotcat.de:1337/api/v0/scans/5657190906be87ad37402dcc'
 ```
 
 **Example Response**
