@@ -6,6 +6,34 @@ Displays how many servers have exp-enabled cipher suites.
 
 **Example curl request**  
 ```sh
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/exp/overview'
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/exp/overview?tld=de'
+$ curl 'https://hotcat.de:1337/api/v0/exp/overview'
+$ curl 'https://hotcat.de:1337/api/v0/exp/overview?tld=de'
 ```
+
+**Example Response**
+```json
+[
+
+{
+
+    "_id": "56769edd8d0585b58f7fb74f",
+    "month": "2015_12",
+    "tld": "__all",
+    "expEnabled": ​23154,
+    "__v": ​0,
+    "id": "56769edd8d0585b58f7fb74f"
+
+},
+
+    {
+        "_id": "56769ff18d0585b58f7fb806",
+        "month": "2015_11",
+        "tld": "__all",
+        "expEnabled": ​18941,
+        "__v": ​0,
+        "id": "56769ff18d0585b58f7fb806"
+    }
+
+]
+```
+Explanation: For example, exp was enabled by ​18941 servers in november 2015.
