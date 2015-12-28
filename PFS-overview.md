@@ -6,7 +6,7 @@ Displays how many servers have perfect forward secrecy enabled and how many does
 
 **Example curl request**  
 ```sh
-$ curl 'http://h2511680.stratoserver.net:1337/api/v0/pfs/overview'
+$ curl 'https://hotcat.de:1337/api/v0/pfs/overview'
 ```
 
 **Example Response**
