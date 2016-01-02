@@ -69,4 +69,4 @@ $ curl 'https://hotcat.de:1337/api/v0/auth/overview?tld=de'
     }
 ]
 ```
-Explanation: For example, RSA was the authentification from ​433321 servers in december 2015.
+Explanation: For example, RSA was the authentication from ​433321 servers in december 2015.
